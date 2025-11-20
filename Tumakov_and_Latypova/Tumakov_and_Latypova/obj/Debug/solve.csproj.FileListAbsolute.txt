@@ -1,0 +1,8 @@
+C:\СИ ШАРП\solve\solve\bin\Debug\solve.exe.config
+C:\СИ ШАРП\solve\solve\bin\Debug\solve.exe
+C:\СИ ШАРП\solve\solve\bin\Debug\solve.pdb
+C:\СИ ШАРП\solve\solve\obj\Debug\solve.csproj.AssemblyReference.cache
+C:\СИ ШАРП\solve\solve\obj\Debug\solve.csproj.CoreCompileInputs.cache
+C:\СИ ШАРП\solve\solve\obj\Debug\solve.exe
+C:\СИ ШАРП\solve\solve\obj\Debug\solve.pdb
+C:\СИ ШАРП\solve\solve\obj\Debug\solve.exe.config
